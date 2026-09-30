@@ -1,7 +1,7 @@
 # 👋 Hi there, I'm Naveen Kunam!
 
 ### 🧠 About Me
-I'm an AI & Backend Engineer with 4+ years of experience building production systems - most recently LLM pipelines and RAG workflows that cut executive reporting time from days to hours at Florida Atlantic University. My core stack is Python, FastAPI, LangChain, and AWS, with a strong foundation in React for full-stack work. I enjoy applying LLM tooling to real operational problems and shipping end-to-end, from architecture to deployment.
+I'm an AI & Backend Engineer with 5 years of experience building production systems - most recently LLM pipelines and RAG workflows that cut executive reporting time from days to hours at Florida Atlantic University. My core stack is Python, FastAPI, LangChain, and AWS, with a strong foundation in React for full-stack work. I enjoy applying LLM tooling to real operational problems and shipping end-to-end, from architecture to deployment.
 
 ---
 
