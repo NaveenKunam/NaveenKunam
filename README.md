@@ -4,5 +4,4 @@ Software Engineer passionate about building backend systems, web applications, a
 
 ### Connect with me
 - [LinkedIn](https://www.linkedin.com/in/kunamnaveen/)
-- [GitHub](https://github.com/NaveenKunam)
 - Email: nrkunam@gmail.com
